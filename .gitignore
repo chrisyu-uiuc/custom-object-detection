@@ -50,3 +50,10 @@ results/
 
 # macOS
 .DS_Store
+
+# Large result files
+results.json
+fast_cli_results.json
+*_results.json
+speed_test.json
+deep_similarity_results.json
